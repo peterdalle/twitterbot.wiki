@@ -5,13 +5,13 @@ Use the [Twitter search operators](https://developer.twitter.com/en/docs/tweets/
 For example, search for user account `@soccerfan`:
 
 ```py 
-RetweetIncludeWords = ["from:soccerfan"]
+retweet_include_words = ["from:soccerfan"]
 ```
 
 Search for hashtag `#football` from user account `@soccerfan`:
 
 ```py 
-RetweetIncludeWords = ["#football+from:soccerfan"]
+retweet_include_words = ["#football+from:soccerfan"]
 ```
 
 ## How do I post the description instead of the title?
