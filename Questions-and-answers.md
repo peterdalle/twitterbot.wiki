@@ -31,3 +31,5 @@ message = shorten_text(description, maxlength=250) + " " + link
 ```
 
 Make sure to keep `maxlength=250` since that will leave some room for Twitter's `t.co` links as well.
+
+## Can I run the script to populate the list of posts from RSS without flooding a Twitter feed?
